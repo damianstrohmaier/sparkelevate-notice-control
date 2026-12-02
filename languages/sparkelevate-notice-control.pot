@@ -1,0 +1,495 @@
+# Copyright (C) 2026 Damian Strohmaier
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Notice Control 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/sparkelevate-notice-control\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-07-29T00:00:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: sparkelevate-notice-control build tooling\n"
+"X-Domain: sparkelevate-notice-control\n"
+
+#: includes/class-source-resolver.php:174
+msgid "Unknown source"
+msgstr ""
+
+#: includes/class-rest-controller.php:223
+#: includes/class-rest-controller.php:398
+msgid "This snoozed notice no longer exists."
+msgstr ""
+
+#: includes/class-rest-controller.php:318
+msgid "This notice is protected and cannot be hidden."
+msgstr ""
+
+#: includes/class-rest-controller.php:341
+#: includes/class-rest-controller.php:414
+#: src/dashboard/edit-modal.js:389
+msgid "Please select at least one user or role."
+msgstr ""
+
+#: includes/class-rest-controller.php:349
+#: includes/class-rest-controller.php:424
+msgid "Only administrators may hide notices for other users."
+msgstr ""
+
+#: includes/class-rest-controller.php:378
+msgid "The list of snoozed notices is full. Please restore some notices first."
+msgstr ""
+
+#: includes/class-admin-page.php:79
+#: src/dashboard/modals.js:148
+#: src/dashboard/modals.js:155
+#: src/dashboard/app.js:340
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin-page.php:119
+#: includes/class-admin-page.php:120
+msgid "Notice Control"
+msgstr ""
+
+#: src/shared/components.js:234
+msgid "All users"
+msgstr ""
+
+#: src/shared/components.js:238
+msgid "No selection"
+msgstr ""
+
+#: src/shared/components.js:245
+msgid "Me"
+msgstr ""
+
+#: src/shared/components.js:281
+#: src/dashboard/edit-modal.js:270
+msgid "All users of this website"
+msgstr ""
+
+#: src/shared/components.js:285
+msgid "No selection — the notice stays visible for all users"
+msgstr ""
+
+#: src/shared/components.js:295
+msgid "%s (you)"
+msgstr ""
+
+#: src/shared/components.js:252
+msgid "%d role"
+msgid_plural "%d roles"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/shared/components.js:262
+msgid "%d user"
+msgid_plural "%d users"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/shared/calendar.js:28
+msgid "Previous year"
+msgstr ""
+
+#: src/shared/calendar.js:35
+msgid "Next year"
+msgstr ""
+
+#: src/shared/calendar.js:114
+msgid "Previous month"
+msgstr ""
+
+#: src/shared/calendar.js:132
+msgid "Next month"
+msgstr ""
+
+#: src/notices/snooze-control.js:65
+msgid "Core and security notices are protected and cannot be hidden."
+msgstr ""
+
+#: src/notices/snooze-control.js:69
+msgid "Protected"
+msgstr ""
+
+#: src/notices/snooze-control.js:117
+#: src/notices/snooze-control.js:118
+msgid "Hide this notice"
+msgstr ""
+
+#: src/notices/snooze-control.js:146
+msgid "Back to the options"
+msgstr ""
+
+#: src/notices/snooze-control.js:150
+msgid "Until which day?"
+msgstr ""
+
+#: src/notices/snooze-control.js:159
+msgid "Hide for 7 days"
+msgstr ""
+
+#: src/notices/snooze-control.js:162
+#: src/notices/snooze-control.js:172
+#: src/dashboard/card.js:166
+msgid "Reappears on %s"
+msgstr ""
+
+#: src/notices/snooze-control.js:169
+msgid "Hide for 30 days"
+msgstr ""
+
+#: src/notices/snooze-control.js:179
+msgid "Hide until a date"
+msgstr ""
+
+#: src/notices/snooze-control.js:180
+msgid "Choose an end date in the calendar"
+msgstr ""
+
+#: src/notices/snooze-control.js:185
+msgid "Hide permanently"
+msgstr ""
+
+#: src/notices/snooze-control.js:186
+msgid "Stays hidden permanently"
+msgstr ""
+
+#: src/notices/snooze-control.js:190
+#: src/dashboard/edit-modal.js:384
+#: src/dashboard/modals.js:77
+#: src/dashboard/modals.js:207
+msgid "Cancel"
+msgstr ""
+
+#: src/notices/snooze-control.js:196
+msgid "Applies to <strong>all users</strong> · <link>Settings</link>"
+msgstr ""
+
+#: src/notices/snooze-control.js:197
+msgid "Applies <strong>only to you</strong> · <link>Settings</link>"
+msgstr ""
+
+#: src/notices/snooze-control.js:219
+msgid "Notice hidden permanently."
+msgstr ""
+
+#: src/notices/snooze-control.js:224
+msgid "Notice hidden — it reappears in %d day."
+msgid_plural "Notice hidden — it reappears in %d days."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/notices/index.js:186
+msgid "Applies to all users."
+msgstr ""
+
+#: src/notices/index.js:187
+msgid "Applies only to you."
+msgstr ""
+
+#: src/notices/index.js:190
+#: src/dashboard/app.js:184
+#: src/dashboard/app.js:236
+msgid "Undo"
+msgstr ""
+
+#: src/notices/index.js:206
+msgid "The notice could not be hidden."
+msgstr ""
+
+#: src/dashboard/card.js:33
+#: src/dashboard/edit-modal.js:199
+#: src/dashboard/app.js:328
+msgid "Permanent"
+msgstr ""
+
+#: src/dashboard/card.js:62
+msgid "😝 days"
+msgstr ""
+
+#: src/dashboard/card.js:121
+msgid "View and edit the notice from %s"
+msgstr ""
+
+#: src/dashboard/card.js:180
+msgid "Hidden for: %s"
+msgstr ""
+
+#: src/dashboard/card.js:191
+msgid "Edit"
+msgstr ""
+
+#: src/dashboard/card.js:199
+#: src/dashboard/edit-modal.js:381
+#: src/dashboard/app.js:449
+msgid "Show again"
+msgstr ""
+
+#: src/dashboard/card.js:54
+#: src/dashboard/card.js:65
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/dashboard/scope-blocks.js:196
+msgid "Remove"
+msgstr ""
+
+#: src/dashboard/scope-blocks.js:215
+msgid "Search users — name, role or email"
+msgstr ""
+
+#: src/dashboard/scope-blocks.js:249
+msgid "No user found."
+msgstr ""
+
+#: src/dashboard/edit-modal.js:43
+#: src/dashboard/modals.js:22
+msgid "Close"
+msgstr ""
+
+#: src/dashboard/edit-modal.js:165
+msgid "Edit %s"
+msgstr ""
+
+#: src/dashboard/edit-modal.js:185
+msgid "Hidden notice"
+msgstr ""
+
+#: src/dashboard/edit-modal.js:194
+msgid "Snooze duration"
+msgstr ""
+
+#: src/dashboard/edit-modal.js:197
+msgid "7 days"
+msgstr ""
+
+#: src/dashboard/edit-modal.js:198
+msgid "30 days"
+msgstr ""
+
+#: src/dashboard/edit-modal.js:213
+msgid "Pick a date"
+msgstr ""
+
+#: src/dashboard/edit-modal.js:236
+msgid "This notice stays hidden permanently."
+msgstr ""
+
+#: src/dashboard/edit-modal.js:253
+msgid "Hidden for"
+msgstr ""
+
+#: src/dashboard/edit-modal.js:278
+msgid "The notice is hidden for all users of this website."
+msgstr ""
+
+#: src/dashboard/edit-modal.js:279
+msgid "Disabled: the audience is defined individually below."
+msgstr ""
+
+#: src/dashboard/edit-modal.js:285
+msgid "Hide for all users"
+msgstr ""
+
+#: src/dashboard/edit-modal.js:312
+msgid "Myself"
+msgstr ""
+
+#: src/dashboard/edit-modal.js:329
+msgid "Specific roles"
+msgstr ""
+
+#: src/dashboard/edit-modal.js:330
+msgid "No role selected"
+msgstr ""
+
+#: src/dashboard/edit-modal.js:346
+msgid "Specific users"
+msgstr ""
+
+#: src/dashboard/edit-modal.js:347
+msgid "No user selected"
+msgstr ""
+
+#: src/dashboard/edit-modal.js:372
+msgid "No audience selected — the notice would stay visible for all users."
+msgstr ""
+
+#: src/dashboard/edit-modal.js:392
+#: src/dashboard/modals.js:209
+msgid "Save"
+msgstr ""
+
+#: src/dashboard/edit-modal.js:239
+msgid "Reappears on %1$s · %2$d day left."
+msgid_plural "Reappears on %1$s · %2$d days left."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/dashboard/modals.js:114
+msgid "Automatic (WordPress language)"
+msgstr ""
+
+#: src/dashboard/modals.js:158
+msgid "Apply to your account on this website."
+msgstr ""
+
+#: src/dashboard/modals.js:170
+msgid "Language"
+msgstr ""
+
+#: src/dashboard/modals.js:171
+msgid "Language of the plugin interface."
+msgstr ""
+
+#: src/dashboard/modals.js:191
+#: src/dashboard/modals.js:200
+msgid "New snoozes apply to all users"
+msgstr ""
+
+#: src/dashboard/modals.js:192
+msgid "Administrators only. Disabled by default — otherwise notices are silently hidden for other users as well."
+msgstr ""
+
+#: src/dashboard/support-button.js:59
+#: src/dashboard/support-button.js:154
+#: src/dashboard/app.js:345
+msgid "Help & support"
+msgstr ""
+
+#: src/dashboard/support-button.js:69
+msgid "Frequently asked questions"
+msgstr ""
+
+#: src/dashboard/support-button.js:70
+msgid "The questions that come up most, answered briefly."
+msgstr ""
+
+#: src/dashboard/support-button.js:75
+msgid "Support forum"
+msgstr ""
+
+#: src/dashboard/support-button.js:76
+msgid "Help with questions. We usually reply within 24 hours."
+msgstr ""
+
+#: src/dashboard/support-button.js:81
+msgid "Report a bug"
+msgstr ""
+
+#: src/dashboard/support-button.js:82
+msgid "Something not working right? Let us know."
+msgstr ""
+
+#: src/dashboard/support-button.js:89
+msgid "Enjoying Notice Control? Rate the plugin."
+msgstr ""
+
+#: src/dashboard/support-button.js:104
+msgid "%d out of 5 stars"
+msgstr ""
+
+#: src/dashboard/support-button.js:120
+msgid "on WordPress.org"
+msgstr ""
+
+#: src/dashboard/support-button.js:129
+msgid "Want to support me?"
+msgstr ""
+
+#: src/dashboard/support-button.js:131
+msgid "☕ Buy me a coffee at <link>buymeacoffee.com</link>."
+msgstr ""
+
+#: src/dashboard/support-button.js:153
+msgid "Help and support"
+msgstr ""
+
+#: src/dashboard/app.js:59
+msgid "Version %s"
+msgstr ""
+
+#: src/dashboard/app.js:71
+msgid "Crafted with ❤️ by Damian Strohmaier @ <link>SparkElevate</link>."
+msgstr ""
+
+#: src/dashboard/app.js:144
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: src/dashboard/app.js:178
+msgid "The notice from “%s” will be shown again."
+msgstr ""
+
+#: src/dashboard/app.js:273
+msgid "“%s” updated."
+msgstr ""
+
+#: src/dashboard/app.js:292
+msgid "Settings saved."
+msgstr ""
+
+#: src/dashboard/app.js:326
+msgid "All"
+msgstr ""
+
+#: src/dashboard/app.js:327
+msgid "Temporary"
+msgstr ""
+
+#: src/dashboard/app.js:355
+msgid "All hidden notices. Currently new snoozes are hidden <strong>for all users</strong> by default — but you can adjust this individually for every notice."
+msgstr ""
+
+#: src/dashboard/app.js:359
+msgid "All hidden notices. Currently new snoozes are hidden <strong>only for you</strong> by default — but you can adjust this individually for every notice."
+msgstr ""
+
+#: src/dashboard/app.js:392
+#: src/dashboard/app.js:485
+msgid "Show all again"
+msgstr ""
+
+#: src/dashboard/app.js:404
+msgid "No entry in this filter."
+msgstr ""
+
+#: src/dashboard/app.js:405
+msgid "No notices hidden."
+msgstr ""
+
+#: src/dashboard/app.js:409
+msgid "Choose the “All” filter to show every hidden notice."
+msgstr ""
+
+#: src/dashboard/app.js:410
+msgid "As soon as you hide a notice in the backend it appears here as a card — with remaining time and scope."
+msgstr ""
+
+#: src/dashboard/app.js:441
+msgid "Show “%s” again?"
+msgstr ""
+
+#: src/dashboard/app.js:444
+msgid "The snooze will be lifted. This notice will then reappear in the backend:"
+msgstr ""
+
+#: src/dashboard/app.js:474
+msgid "Show all notices again?"
+msgstr ""
+
+#: src/dashboard/app.js:225
+msgid "%d notice will be shown again."
+msgid_plural "%d notices will be shown again."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/dashboard/app.js:477
+msgid "The list will be emptied. %d notice reappears the next time the backend loads — including notices hidden for other roles or users."
+msgid_plural "The list will be emptied. All %d notices reappear the next time the backend loads — including notices hidden for other roles or users."
+msgstr[0] ""
+msgstr[1] ""

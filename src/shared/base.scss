@@ -1,0 +1,200 @@
+/**
+ * Shared plugin styles: font, scoped reset, animations, toast stack,
+ * scrollbars, previews.
+ * Everything is nc- prefixed so nothing collides with WP admin styles.
+ */
+
+/* Inter, bundled locally (SIL Open Font License 1.1, GPL compatible).
+   Nothing is loaded from a CDN. The unicode-range split means a browser
+   only downloads the Latin Extended file when the page actually shows
+   such a character.
+
+   The paths are relative to the *entry* stylesheets, not to this file:
+   Sass does not rebase url() when a partial is pulled in with @use, so
+   webpack resolves them from src/dashboard/ and src/notices/. */
+@each $weight in 400, 500, 600 {
+	@font-face {
+		font-family: 'Notice Control Inter';
+		font-style: normal;
+		font-weight: $weight;
+		font-display: swap;
+		src: url('../shared/fonts/inter-latin-#{$weight}-normal.woff2') format('woff2');
+		unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6,
+			U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC,
+			U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	}
+
+	@font-face {
+		font-family: 'Notice Control Inter';
+		font-style: normal;
+		font-weight: $weight;
+		font-display: swap;
+		src: url('../shared/fonts/inter-latin-ext-#{$weight}-normal.woff2') format('woff2');
+		unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7,
+			U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F,
+			U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F,
+			U+A720-A7FF;
+	}
+}
+
+/* Scoped baseline for every plugin surface. Tailwind's global preflight
+   stays disabled so the WP admin keeps its own look; this replicates just
+   the parts the interface relies on — otherwise the admin stylesheet
+   pushes its own font size, line height and paragraph margins into the
+   plugin and the spacing no longer matches the design.
+
+   The scope sits in :where() on purpose. Written as a plain descendant
+   selector these rules score 0-1-1 and would outrank every single-class
+   utility (0-1-0) — which silently overrode text sizes, colours and
+   spacing on every button and paragraph. With :where() contributing
+   nothing, the rules land at plain element level: still enough to beat
+   the admin stylesheet, never enough to beat a utility. */
+:where(.nc-font-sans, .nc-toast-stack) {
+	font-family: 'Notice Control Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+		Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;
+	font-size: 16px;
+	line-height: 1.5;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+:where(.nc-font-sans, .nc-toast-stack) *,
+:where(.nc-font-sans, .nc-toast-stack) *::before,
+:where(.nc-font-sans, .nc-toast-stack) *::after {
+	box-sizing: border-box;
+}
+
+:where(.nc-font-sans, .nc-toast-stack) p,
+:where(.nc-font-sans, .nc-toast-stack) h1,
+:where(.nc-font-sans, .nc-toast-stack) h2,
+:where(.nc-font-sans, .nc-toast-stack) h3,
+:where(.nc-font-sans, .nc-toast-stack) h4,
+:where(.nc-font-sans, .nc-toast-stack) ul,
+:where(.nc-font-sans, .nc-toast-stack) ol,
+:where(.nc-font-sans, .nc-toast-stack) figure {
+	margin: 0;
+	padding: 0;
+}
+
+:where(.nc-font-sans, .nc-toast-stack) button,
+:where(.nc-font-sans, .nc-toast-stack) input,
+:where(.nc-font-sans, .nc-toast-stack) select,
+:where(.nc-font-sans, .nc-toast-stack) textarea {
+	font-family: inherit;
+	line-height: inherit;
+	letter-spacing: inherit;
+	margin: 0;
+}
+
+/* WP admin gives links an underline and a focus box-shadow; both fight
+   with the button-like rows in the menus and dialogs. */
+:where(.nc-font-sans, .nc-toast-stack) a,
+:where(.nc-font-sans, .nc-toast-stack) a:focus,
+:where(.nc-font-sans, .nc-toast-stack) a:hover {
+	text-decoration: none;
+	box-shadow: none;
+}
+
+@keyframes nc-fade-in {
+	from { opacity: 0; }
+	to { opacity: 1; }
+}
+
+@keyframes nc-card-in {
+	from { opacity: 0; transform: translateY(8px); }
+	to { opacity: 1; transform: none; }
+}
+
+@keyframes nc-pop-in {
+	from { opacity: 0; transform: translateY(-6px) scale(0.97); }
+	to { opacity: 1; transform: none; }
+}
+
+@keyframes nc-toast-bar-run {
+	from { transform: scaleX(1); }
+	to { transform: scaleX(0); }
+}
+
+/* Month paging — the direction shows where the calendar moved. */
+@keyframes nc-month-next-run {
+	from { opacity: 0; transform: translateX(12px); }
+	to { opacity: 1; transform: none; }
+}
+
+@keyframes nc-month-prev-run {
+	from { opacity: 0; transform: translateX(-12px); }
+	to { opacity: 1; transform: none; }
+}
+
+.nc-anim-fade-in { animation: nc-fade-in 0.2s ease-out; }
+.nc-anim-card-in { animation: nc-card-in 0.3s cubic-bezier(0.2, 0.7, 0.3, 1) both; }
+.nc-anim-pop-in { animation: nc-pop-in 0.18s cubic-bezier(0.2, 0.7, 0.3, 1) both; }
+.nc-anim-month-next { animation: nc-month-next-run 0.22s cubic-bezier(0.2, 0.7, 0.3, 1) both; }
+.nc-anim-month-prev { animation: nc-month-prev-run 0.22s cubic-bezier(0.2, 0.7, 0.3, 1) both; }
+
+/* Clean, subtle scrollbar inside dialogs. */
+.nc-scrollbox {
+	scrollbar-width: thin;
+	scrollbar-color: #d4d4d8 transparent;
+
+	&::-webkit-scrollbar { width: 8px; height: 8px; }
+	&::-webkit-scrollbar-track { background: transparent; }
+	&::-webkit-scrollbar-thumb {
+		background: #d4d4d8;
+		border-radius: 999px;
+		border: 2px solid transparent;
+		background-clip: padding-box;
+	}
+	&::-webkit-scrollbar-thumb:hover { background: #a1a1aa; background-clip: padding-box; }
+}
+
+.nc-clamp-2 {
+	display: -webkit-box;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+	overflow: hidden;
+}
+
+/* Toast stack: bottom left, offset by the admin menu width. */
+.nc-toast-stack {
+	position: fixed;
+	bottom: 20px;
+	left: 180px;
+	z-index: 100000;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+body.folded .nc-toast-stack { left: 56px; }
+
+@media screen and ( max-width: 782px ) {
+	.nc-toast-stack { left: 20px; right: 20px; }
+}
+
+.nc-toast-bar {
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	height: 2px;
+	width: 100%;
+	transform-origin: left;
+	background: rgba( 142, 199, 240, 0.7 );
+	animation-name: nc-toast-bar-run;
+	animation-timing-function: linear;
+	animation-fill-mode: forwards;
+}
+
+/* Preview of a stored notice, shown on admin gray so it reads as "the
+   notice as it stood in the backend". The inner markup keeps its native
+   WP notice classes; only spacing is neutralized. */
+.nc-preview-frame {
+	background: #f0f0f1;
+
+	.notice,
+	.updated,
+	.error {
+		margin: 0 !important;
+		display: block;
+	}
+}

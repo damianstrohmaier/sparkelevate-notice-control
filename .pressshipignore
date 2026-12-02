@@ -1,0 +1,24 @@
+# src/ ships with the plugin on purpose: WordPress.org requires the
+# human-readable source of the minified files in build/.
+# build/ contains the compiled runtime assets and MUST be in the package;
+# the negation overrides pressship's default artifact excludes.
+!build/
+!build/**
+
+# Translations are not shipped. WordPress.org generates and delivers them
+# through translate.wordpress.org; the .po files here are the source that
+# gets uploaded there, not something the package should carry.
+languages/
+
+node_modules/
+bin/
+tests/
+.github/
+package.json
+package-lock.json
+webpack.config.js
+tailwind.config.js
+postcss.config.js
+.pressshipignore
+*.map
+*.zip

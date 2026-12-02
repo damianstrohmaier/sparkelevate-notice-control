@@ -1,0 +1,499 @@
+# German translation for Notice Control.
+# Copyright (C) 2026 Damian Strohmaier
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Notice Control 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/sparkelevate-notice-control\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-07-29T00:00:00+00:00\n"
+"PO-Revision-Date: 2026-07-29 12:00+0200\n"
+"Last-Translator: Damian Strohmaier\n"
+"Language-Team: German\n"
+"Language: de_DE\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: sparkelevate-notice-control build tooling\n"
+"X-Domain: sparkelevate-notice-control\n"
+
+#: includes/class-source-resolver.php:174
+msgid "Unknown source"
+msgstr "Unbekannte Quelle"
+
+#: includes/class-rest-controller.php:223
+#: includes/class-rest-controller.php:395
+msgid "This snoozed notice no longer exists."
+msgstr "Diese ausgeblendete Meldung existiert nicht mehr."
+
+#: includes/class-rest-controller.php:318
+msgid "This notice is protected and cannot be hidden."
+msgstr "Diese Meldung ist geschützt und kann nicht ausgeblendet werden."
+
+#: includes/class-rest-controller.php:341
+#: includes/class-rest-controller.php:410
+#: src/dashboard/edit-modal.js:390
+msgid "Please select at least one user or role."
+msgstr "Bitte mindestens eine Rolle oder einen Benutzer auswählen."
+
+#: includes/class-rest-controller.php:349
+#: includes/class-rest-controller.php:420
+msgid "Only administrators may hide notices for other users."
+msgstr "Nur Administratoren dürfen Meldungen für andere Benutzer ausblenden."
+
+#: includes/class-rest-controller.php:375
+msgid "The list of snoozed notices is full. Please restore some notices first."
+msgstr "Die Liste der ausgeblendeten Meldungen ist voll. Bitte blende zuerst einige Meldungen wieder ein."
+
+#: src/dashboard/app.js:56
+msgid "Version %s"
+msgstr "Version %s"
+
+#: src/dashboard/app.js:66
+msgid "Crafted with ❤️ by Damian Strohmaier @ <link>SparkElevate</link>."
+msgstr "Entwickelt mit ❤️ von Damian Strohmaier @ <link>SparkElevate</link>."
+
+#: includes/class-admin-page.php:84
+#: includes/class-admin-page.php:85
+msgid "Notice Control"
+msgstr "Notice Control"
+
+#: src/shared/components.js:234
+msgid "All users"
+msgstr "Alle Benutzer"
+
+#: src/shared/components.js:238
+msgid "No selection"
+msgstr "Keine Auswahl"
+
+#: src/shared/components.js:245
+msgid "Me"
+msgstr "Ich"
+
+#: src/shared/components.js:281
+#: src/dashboard/edit-modal.js:271
+msgid "All users of this website"
+msgstr "Alle Benutzer dieser Website"
+
+#: src/shared/components.js:285
+msgid "No selection — the notice stays visible for all users"
+msgstr "Keine Auswahl – die Meldung bleibt für alle Benutzer sichtbar"
+
+#: src/shared/components.js:295
+msgid "%s (you)"
+msgstr "%s (du)"
+
+#: src/shared/components.js:252
+msgid "%d role"
+msgid_plural "%d roles"
+msgstr[0] "%d Rolle"
+msgstr[1] "%d Rollen"
+
+#: src/shared/components.js:262
+msgid "%d user"
+msgid_plural "%d users"
+msgstr[0] "%d Benutzer"
+msgstr[1] "%d Benutzer"
+
+#: src/shared/calendar.js:28
+msgid "Previous year"
+msgstr "Vorheriges Jahr"
+
+#: src/shared/calendar.js:35
+msgid "Next year"
+msgstr "Nächstes Jahr"
+
+#: src/shared/calendar.js:113
+msgid "Previous month"
+msgstr "Vorheriger Monat"
+
+#: src/shared/calendar.js:131
+msgid "Next month"
+msgstr "Nächster Monat"
+
+#: src/notices/snooze-control.js:65
+msgid "Core and security notices are protected and cannot be hidden."
+msgstr "Core- und Sicherheitsmeldungen sind geschützt und können nicht ausgeblendet werden."
+
+#: src/notices/snooze-control.js:69
+msgid "Protected"
+msgstr "Geschützt"
+
+#: src/notices/snooze-control.js:116
+#: src/notices/snooze-control.js:117
+msgid "Hide this notice"
+msgstr "Diese Meldung ausblenden"
+
+#: src/notices/snooze-control.js:138
+msgid "Back to the options"
+msgstr "Zurück zur Auswahl"
+
+#: src/notices/snooze-control.js:142
+msgid "Until which day?"
+msgstr "Bis zu welchem Tag?"
+
+#: src/notices/snooze-control.js:151
+msgid "Hide for 7 days"
+msgstr "Für 7 Tage ausblenden"
+
+#: src/notices/snooze-control.js:154
+#: src/notices/snooze-control.js:164
+#: src/dashboard/card.js:151
+msgid "Reappears on %s"
+msgstr "Wird am %s wieder eingeblendet"
+
+#: src/notices/snooze-control.js:161
+msgid "Hide for 30 days"
+msgstr "Für 30 Tage ausblenden"
+
+#: src/notices/snooze-control.js:171
+msgid "Hide until a date"
+msgstr "Bis zu einem Datum ausblenden"
+
+#: src/notices/snooze-control.js:172
+msgid "Choose an end date in the calendar"
+msgstr "Enddatum im Kalender wählen"
+
+#: src/notices/snooze-control.js:177
+msgid "Hide permanently"
+msgstr "Dauerhaft ausblenden"
+
+#: src/notices/snooze-control.js:178
+msgid "Stays hidden permanently"
+msgstr "Bleibt dauerhaft ausgeblendet"
+
+#: src/notices/snooze-control.js:182
+#: src/dashboard/edit-modal.js:385
+#: src/dashboard/modals.js:77
+#: src/dashboard/modals.js:202
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#: src/notices/snooze-control.js:188
+msgid "Applies to <strong>all users</strong> · <link>Settings</link>"
+msgstr "Gilt für <strong>alle Benutzer</strong> · <link>Einstellungen</link>"
+
+#: src/notices/snooze-control.js:195
+msgid "Applies <strong>only to you</strong> · <link>Settings</link>"
+msgstr "Gilt <strong>nur für dich</strong> · <link>Einstellungen</link>"
+
+#: src/notices/snooze-control.js:216
+msgid "Notice hidden permanently."
+msgstr "Meldung dauerhaft ausgeblendet."
+
+#: src/notices/snooze-control.js:221
+msgid "Notice hidden — it reappears in %d day."
+msgid_plural "Notice hidden — it reappears in %d days."
+msgstr[0] "Meldung ausgeblendet – wird in %d Tag wieder eingeblendet."
+msgstr[1] "Meldung ausgeblendet – wird in %d Tagen wieder eingeblendet."
+
+#: src/notices/index.js:141
+msgid "Applies to all users."
+msgstr "Gilt für alle Benutzer."
+
+#: src/notices/index.js:142
+msgid "Applies only to you."
+msgstr "Gilt nur für dich."
+
+#: src/notices/index.js:145
+#: src/dashboard/app.js:112
+#: src/dashboard/app.js:164
+msgid "Undo"
+msgstr "Rückgängig"
+
+#: src/notices/index.js:156
+msgid "The notice could not be hidden."
+msgstr "Die Meldung konnte nicht ausgeblendet werden."
+
+#: src/dashboard/card.js:32
+#: src/dashboard/edit-modal.js:200
+#: src/dashboard/app.js:255
+msgid "Permanent"
+msgstr "Dauerhaft"
+
+#: src/dashboard/card.js:106
+msgid "View and edit the notice from %s"
+msgstr "Meldung von %s ansehen und bearbeiten"
+
+#: src/dashboard/card.js:165
+msgid "Hidden for: %s"
+msgstr "Ausgeblendet für: %s"
+
+#: src/dashboard/card.js:176
+msgid "Edit"
+msgstr "Bearbeiten"
+
+#: src/dashboard/card.js:184
+#: src/dashboard/edit-modal.js:382
+#: src/dashboard/app.js:369
+msgid "Show again"
+msgstr "Wieder einblenden"
+
+#: src/dashboard/card.js:50
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d Tag"
+msgstr[1] "%d Tage"
+
+#: src/dashboard/card.js:70
+msgid "😝 days"
+msgstr "😝 Tage"
+
+#: src/dashboard/scope-blocks.js:196
+msgid "Remove"
+msgstr "Entfernen"
+
+#: src/dashboard/scope-blocks.js:215
+msgid "Search users — name, role or email"
+msgstr "Benutzer suchen – Name, Rolle oder E-Mail"
+
+#: src/dashboard/scope-blocks.js:249
+msgid "No user found."
+msgstr "Kein Benutzer gefunden."
+
+#: src/dashboard/edit-modal.js:43
+#: src/dashboard/modals.js:22
+msgid "Close"
+msgstr "Schließen"
+
+#: src/dashboard/edit-modal.js:165
+msgid "Edit %s"
+msgstr "%s bearbeiten"
+
+#: src/dashboard/edit-modal.js:186
+msgid "Hidden notice"
+msgstr "Ausgeblendete Meldung"
+
+#: src/dashboard/edit-modal.js:195
+msgid "Snooze duration"
+msgstr "Dauer der Ausblendung"
+
+#: src/dashboard/edit-modal.js:198
+msgid "7 days"
+msgstr "7 Tage"
+
+#: src/dashboard/edit-modal.js:199
+msgid "30 days"
+msgstr "30 Tage"
+
+#: src/dashboard/edit-modal.js:214
+msgid "Pick a date"
+msgstr "Datum wählen"
+
+#: src/dashboard/edit-modal.js:237
+msgid "This notice stays hidden permanently."
+msgstr "Diese Meldung bleibt dauerhaft ausgeblendet."
+
+#: src/dashboard/edit-modal.js:254
+msgid "Hidden for"
+msgstr "Ausgeblendet für"
+
+#: src/dashboard/edit-modal.js:279
+msgid "The notice is hidden for all users of this website."
+msgstr "Die Meldung wird für alle Benutzer dieser Website ausgeblendet."
+
+#: src/dashboard/edit-modal.js:280
+msgid "Disabled: the audience is defined individually below."
+msgstr "Deaktiviert: Die Zielgruppe wird unten individuell festgelegt."
+
+#: src/dashboard/edit-modal.js:286
+msgid "Hide for all users"
+msgstr "Für alle Benutzer ausblenden"
+
+#: src/dashboard/edit-modal.js:313
+msgid "Myself"
+msgstr "Mich selbst"
+
+#: src/dashboard/edit-modal.js:330
+msgid "Specific roles"
+msgstr "Bestimmte Rollen"
+
+#: src/dashboard/edit-modal.js:331
+msgid "No role selected"
+msgstr "Keine Rolle ausgewählt"
+
+#: src/dashboard/edit-modal.js:347
+msgid "Specific users"
+msgstr "Bestimmte Benutzer"
+
+#: src/dashboard/edit-modal.js:348
+msgid "No user selected"
+msgstr "Kein Benutzer ausgewählt"
+
+#: src/dashboard/edit-modal.js:373
+msgid "No audience selected — the notice would stay visible for all users."
+msgstr "Keine Zielgruppe ausgewählt – die Meldung bliebe für alle Benutzer sichtbar."
+
+#: src/dashboard/edit-modal.js:393
+#: src/dashboard/modals.js:204
+msgid "Save"
+msgstr "Speichern"
+
+#: src/dashboard/edit-modal.js:240
+msgid "Reappears on %1$s · %2$d day left."
+msgid_plural "Reappears on %1$s · %2$d days left."
+msgstr[0] "Wird am %1$s wieder eingeblendet · noch %2$d Tag."
+msgstr[1] "Wird am %1$s wieder eingeblendet · noch %2$d Tage."
+
+#: src/dashboard/modals.js:114
+msgid "Automatic (WordPress language)"
+msgstr "Automatisch (WordPress-Sprache)"
+
+#: src/dashboard/modals.js:148
+#: src/dashboard/modals.js:155
+#: src/dashboard/app.js:267
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: src/dashboard/modals.js:158
+msgid "Apply to your account on this website."
+msgstr "Gelten für dein Konto auf dieser Website."
+
+#: src/dashboard/modals.js:166
+msgid "Language"
+msgstr "Sprache"
+
+#: src/dashboard/modals.js:167
+msgid "Language of the plugin interface."
+msgstr "Sprache der Plugin-Oberfläche."
+
+#: src/dashboard/modals.js:186
+#: src/dashboard/modals.js:195
+msgid "New snoozes apply to all users"
+msgstr "Neue Ausblendungen für alle Benutzer"
+
+#: src/dashboard/modals.js:187
+msgid "Administrators only. Disabled by default — otherwise notices are silently hidden for other users as well."
+msgstr "Nur für Administratoren. Standardmäßig deaktiviert – andernfalls werden Meldungen unbemerkt auch für andere Benutzer ausgeblendet."
+
+#: src/dashboard/support-button.js:53
+#: src/dashboard/support-button.js:121
+msgid "Help & support"
+msgstr "Hilfe und Support"
+
+#: src/dashboard/support-button.js:63
+msgid "Frequently asked questions"
+msgstr "Häufige Fragen"
+
+#: src/dashboard/support-button.js:64
+msgid "The questions that come up most, answered briefly."
+msgstr "Die häufigsten Fragen, kurz beantwortet."
+
+#: src/dashboard/support-button.js:69
+msgid "Support forum"
+msgstr "Support-Forum"
+
+#: src/dashboard/support-button.js:70
+msgid "Help with questions. We usually reply within 24 hours."
+msgstr "Hilfe bei Fragen. Wir antworten meist innerhalb von 24 Stunden."
+
+#: src/dashboard/support-button.js:75
+msgid "Report a bug"
+msgstr "Fehler melden"
+
+#: src/dashboard/support-button.js:76
+msgid "Something not working right? Let us know."
+msgstr "Etwas funktioniert nicht richtig? Sag uns Bescheid."
+
+#: src/dashboard/support-button.js:83
+msgid "Enjoying Notice Control? Rate the plugin."
+msgstr "Gefällt dir Notice Control? Bewerte das Plugin."
+
+#: src/dashboard/support-button.js:104
+msgid "%d out of 5 stars"
+msgstr "%d von 5 Sternen"
+
+#: src/dashboard/support-button.js:120
+msgid "on WordPress.org"
+msgstr "auf WordPress.org"
+
+#: src/dashboard/support-button.js:122
+msgid "Want to support me?"
+msgstr "Du möchtest mich unterstützen?"
+
+#: src/dashboard/support-button.js:124
+msgid "☕ Buy me a coffee at <link>buymeacoffee.com</link>."
+msgstr "☕ Spendier mir einen Kaffee bei <link>buymeacoffee.com</link>."
+
+#: src/dashboard/support-button.js:120
+msgid "Help and support"
+msgstr "Hilfe und Support"
+
+#: src/dashboard/app.js:72
+msgid "Something went wrong. Please try again."
+msgstr "Etwas ist schiefgelaufen. Bitte versuche es erneut."
+
+#: src/dashboard/app.js:106
+msgid "The notice from “%s” will be shown again."
+msgstr "Meldung von „%s“ wird wieder eingeblendet."
+
+#: src/dashboard/app.js:199
+msgid "“%s” updated."
+msgstr "„%s“ aktualisiert."
+
+#: src/dashboard/app.js:218
+msgid "Settings saved."
+msgstr "Einstellungen gespeichert."
+
+#: src/dashboard/app.js:253
+msgid "All"
+msgstr "Alle"
+
+#: src/dashboard/app.js:254
+msgid "Temporary"
+msgstr "Befristet"
+
+#: src/dashboard/app.js:271
+#: src/dashboard/app.js:413
+msgid "Show all again"
+msgstr "Alle wieder einblenden"
+
+#: src/dashboard/app.js:282
+msgid "All hidden notices. Currently new snoozes are hidden <strong>for all users</strong> by default — but you can adjust this individually for every notice."
+msgstr "Alle ausgeblendeten Meldungen. Aktuell werden diese standardmäßig <strong>für alle Benutzer</strong> verborgen – du kannst sie aber für jede Meldung individuell anpassen."
+
+#: src/dashboard/app.js:289
+msgid "All hidden notices. Currently new snoozes are hidden <strong>only for you</strong> by default — but you can adjust this individually for every notice."
+msgstr "Alle ausgeblendeten Meldungen. Aktuell werden diese standardmäßig <strong>nur für dich</strong> verborgen – du kannst sie aber für jede Meldung individuell anpassen."
+
+#: src/dashboard/app.js:324
+msgid "No entry in this filter."
+msgstr "Kein Eintrag in diesem Filter."
+
+#: src/dashboard/app.js:325
+msgid "No notices hidden."
+msgstr "Keine Meldungen ausgeblendet."
+
+#: src/dashboard/app.js:329
+msgid "Choose the “All” filter to show every hidden notice."
+msgstr "Wähle den Filter „Alle“, um sämtliche ausgeblendeten Meldungen anzuzeigen."
+
+#: src/dashboard/app.js:330
+msgid "As soon as you hide a notice in the backend it appears here as a card — with remaining time and scope."
+msgstr "Sobald du im Backend eine Meldung ausblendest, erscheint sie hier als Kachel – mit Restlaufzeit und Gültigkeitsbereich."
+
+#: src/dashboard/app.js:361
+msgid "Show “%s” again?"
+msgstr "„%s“ wieder einblenden?"
+
+#: src/dashboard/app.js:364
+msgid "The snooze will be lifted. This notice will then reappear in the backend:"
+msgstr "Die Ausblendung wird aufgehoben. Diese Meldung erscheint danach wieder im Backend:"
+
+#: src/dashboard/app.js:394
+msgid "Show all notices again?"
+msgstr "Alle Meldungen wieder einblenden?"
+
+#: src/dashboard/app.js:441
+msgid "The list will be emptied. %d notice reappears the next time the backend loads — including notices hidden for other roles or users."
+msgid_plural "The list will be emptied. All %d notices reappear the next time the backend loads — including notices hidden for other roles or users."
+msgstr[0] "Die Liste wird geleert. %d Meldung erscheint beim nächsten Laden des Backends wieder – auch Meldungen, die für andere Rollen oder Benutzer ausgeblendet sind."
+msgstr[1] "Die Liste wird geleert. Alle %d Meldungen erscheinen beim nächsten Laden des Backends wieder – auch Meldungen, die für andere Rollen oder Benutzer ausgeblendet sind."
+
+#: src/dashboard/app.js:153
+msgid "%d notice will be shown again."
+msgid_plural "%d notices will be shown again."
+msgstr[0] "%d Meldung wird wieder eingeblendet."
+msgstr[1] "%d Meldungen werden wieder eingeblendet."
+
+#: src/dashboard/app.js:403

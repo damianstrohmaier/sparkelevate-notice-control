@@ -1,0 +1,28 @@
+Notice Control — WordPress plugin
+Copyright (C) 2026 Damian Strohmaier
+
+This program is free software; you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation; either version 2 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program; if not, see https://www.gnu.org/licenses/gpl-2.0.html
+
+---
+
+Bundled third-party resources:
+
+- Tabler Icons (https://tabler.io/icons), MIT License,
+  Copyright (c) 2020-2026 Paweł Kuna. Individual icons are compiled
+  into the JavaScript bundles in build/.
+
+- Inter (https://rsms.me/inter/), SIL Open Font License 1.1,
+  Copyright (c) 2016-2026 The Inter Project Authors. The Latin and Latin
+  Extended subsets in weights 400, 500 and 600 ship as WOFF2 files in
+  src/shared/fonts/ and build/fonts/.

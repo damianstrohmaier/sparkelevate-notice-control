@@ -1,0 +1,358 @@
+# Italian translation for Notice Control.
+# Copyright (C) 2026 Damian Strohmaier
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Notice Control 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/sparkelevate-notice-control\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: it_IT\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: sparkelevate-notice-control build tooling\n"
+"X-Domain: sparkelevate-notice-control\n"
+
+msgid "Unknown source"
+msgstr "Origine sconosciuta"
+
+msgid "This snoozed notice no longer exists."
+msgstr "Questo avviso nascosto non esiste più."
+
+msgid "This notice is protected and cannot be hidden."
+msgstr "Questo avviso è protetto e non può essere nascosto."
+
+msgid "Please select at least one user or role."
+msgstr "Seleziona almeno un utente o un ruolo."
+
+msgid "Only administrators may hide notices for other users."
+msgstr "Solo gli amministratori possono nascondere avvisi ad altri utenti."
+
+msgid "The list of snoozed notices is full. Please restore some notices first."
+msgstr "L’elenco degli avvisi nascosti è pieno. Mostrane di nuovo qualcuno prima di continuare."
+
+msgid "Settings"
+msgstr "Impostazioni"
+
+msgid "Notice Control"
+msgstr "Notice Control"
+
+msgid "All users"
+msgstr "Tutti gli utenti"
+
+msgid "No selection"
+msgstr "Nessuna selezione"
+
+msgid "Me"
+msgstr "Io"
+
+msgid "All users of this website"
+msgstr "Tutti gli utenti di questo sito"
+
+msgid "No selection — the notice stays visible for all users"
+msgstr "Nessuna selezione: l’avviso resterebbe visibile a tutti"
+
+msgid "%s (you)"
+msgstr "%s (tu)"
+
+msgid "%d role"
+msgid_plural "%d roles"
+msgstr[0] "%d ruolo"
+msgstr[1] "%d ruoli"
+
+msgid "%d user"
+msgid_plural "%d users"
+msgstr[0] "%d utente"
+msgstr[1] "%d utenti"
+
+msgid "Previous year"
+msgstr "Anno precedente"
+
+msgid "Next year"
+msgstr "Anno successivo"
+
+msgid "Previous month"
+msgstr "Mese precedente"
+
+msgid "Next month"
+msgstr "Mese successivo"
+
+msgid "Core and security notices are protected and cannot be hidden."
+msgstr "Gli avvisi del core e quelli di sicurezza sono protetti: non possono essere nascosti."
+
+msgid "Protected"
+msgstr "Protetto"
+
+msgid "Hide this notice"
+msgstr "Nascondi questo avviso"
+
+msgid "Back to the options"
+msgstr "Torna alle opzioni"
+
+msgid "Until which day?"
+msgstr "Fino a che giorno?"
+
+msgid "Hide for 7 days"
+msgstr "Nascondi per 7 giorni"
+
+msgid "Reappears on %s"
+msgstr "Riappare il %s"
+
+msgid "Hide for 30 days"
+msgstr "Nascondi per 30 giorni"
+
+msgid "Hide until a date"
+msgstr "Nascondi fino a una data"
+
+msgid "Choose an end date in the calendar"
+msgstr "Scegli la data finale nel calendario"
+
+msgid "Hide permanently"
+msgstr "Nascondi per sempre"
+
+msgid "Stays hidden permanently"
+msgstr "Non riapparirà più"
+
+msgid "Cancel"
+msgstr "Annulla"
+
+msgid "Applies to <strong>all users</strong> · <link>Settings</link>"
+msgstr "Vale per <strong>tutti gli utenti</strong> · <link>Impostazioni</link>"
+
+msgid "Applies <strong>only to you</strong> · <link>Settings</link>"
+msgstr "Vale <strong>solo per te</strong> · <link>Impostazioni</link>"
+
+msgid "Notice hidden permanently."
+msgstr "Avviso nascosto per sempre."
+
+msgid "Notice hidden — it reappears in %d day."
+msgid_plural "Notice hidden — it reappears in %d days."
+msgstr[0] "Avviso nascosto: riapparirà tra %d giorno."
+msgstr[1] "Avviso nascosto: riapparirà tra %d giorni."
+
+msgid "Applies to all users."
+msgstr "Vale per tutti gli utenti."
+
+msgid "Applies only to you."
+msgstr "Vale solo per te."
+
+msgid "Undo"
+msgstr "Annulla"
+
+msgid "The notice could not be hidden."
+msgstr "Non è stato possibile nascondere l’avviso."
+
+msgid "Permanent"
+msgstr "Permanente"
+
+msgid "😝 days"
+msgstr "😝 giorni"
+
+msgid "View and edit the notice from %s"
+msgstr "Vedi e modifica l’avviso di %s"
+
+msgid "Hidden for: %s"
+msgstr "Nascosto per: %s"
+
+msgid "Edit"
+msgstr "Modifica"
+
+msgid "Show again"
+msgstr "Mostra di nuovo"
+
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d giorno"
+msgstr[1] "%d giorni"
+
+msgid "Remove"
+msgstr "Rimuovi"
+
+msgid "Search users — name, role or email"
+msgstr "Cerca utenti: nome, ruolo o email"
+
+msgid "No user found."
+msgstr "Nessun utente trovato."
+
+msgid "Close"
+msgstr "Chiudi"
+
+msgid "Edit %s"
+msgstr "Modifica %s"
+
+msgid "Hidden notice"
+msgstr "Avviso nascosto"
+
+msgid "Snooze duration"
+msgstr "Durata"
+
+msgid "7 days"
+msgstr "7 giorni"
+
+msgid "30 days"
+msgstr "30 giorni"
+
+msgid "Pick a date"
+msgstr "Scegli una data"
+
+msgid "This notice stays hidden permanently."
+msgstr "Questo avviso non riapparirà più."
+
+msgid "Hidden for"
+msgstr "Nascosto per"
+
+msgid "The notice is hidden for all users of this website."
+msgstr "L’avviso viene nascosto a tutti gli utenti di questo sito."
+
+msgid "Disabled: the audience is defined individually below."
+msgstr "Disattivato: qui sotto scegli chi è interessato."
+
+msgid "Hide for all users"
+msgstr "Nascondi a tutti gli utenti"
+
+msgid "Myself"
+msgstr "Solo io"
+
+msgid "Specific roles"
+msgstr "Ruoli specifici"
+
+msgid "No role selected"
+msgstr "Nessun ruolo selezionato"
+
+msgid "Specific users"
+msgstr "Utenti specifici"
+
+msgid "No user selected"
+msgstr "Nessun utente selezionato"
+
+msgid "No audience selected — the notice would stay visible for all users."
+msgstr "Non hai scelto nessuno: l’avviso resterebbe visibile a tutti."
+
+msgid "Save"
+msgstr "Salva"
+
+msgid "Reappears on %1$s · %2$d day left."
+msgid_plural "Reappears on %1$s · %2$d days left."
+msgstr[0] "Riappare il %1$s · manca %2$d giorno."
+msgstr[1] "Riappare il %1$s · mancano %2$d giorni."
+
+msgid "Automatic (WordPress language)"
+msgstr "Automatico (lingua di WordPress)"
+
+msgid "Apply to your account on this website."
+msgstr "Valgono per il tuo account su questo sito."
+
+msgid "Language"
+msgstr "Lingua"
+
+msgid "Language of the plugin interface."
+msgstr "Lingua dell’interfaccia del plugin."
+
+msgid "New snoozes apply to all users"
+msgstr "Nascondi in modo predefinito a tutti gli utenti"
+
+msgid "Administrators only. Disabled by default — otherwise notices are silently hidden for other users as well."
+msgstr "Solo per gli amministratori. Disattivato di default: altrimenti gli avvisi sparirebbero anche per gli altri senza che se ne accorgano."
+
+msgid "Help & support"
+msgstr "Aiuto e supporto"
+
+msgid "Frequently asked questions"
+msgstr "Domande frequenti"
+
+msgid "The questions that come up most, answered briefly."
+msgstr "Le domande più comuni, con risposte brevi."
+
+msgid "Support forum"
+msgstr "Forum di supporto"
+
+msgid "Help with questions. We usually reply within 24 hours."
+msgstr "Hai domande? Di solito rispondiamo entro 24 ore."
+
+msgid "Report a bug"
+msgstr "Segnala un problema"
+
+msgid "Something not working right? Let us know."
+msgstr "Qualcosa non funziona come dovrebbe? Faccelo sapere."
+
+msgid "Enjoying Notice Control? Rate the plugin."
+msgstr "Ti piace Notice Control? Lascia una recensione."
+
+msgid "%d out of 5 stars"
+msgstr "%d stelle su 5"
+
+msgid "on WordPress.org"
+msgstr "su WordPress.org"
+
+msgid "Want to support me?"
+msgstr "Vuoi sostenermi?"
+
+msgid "☕ Buy me a coffee at <link>buymeacoffee.com</link>."
+msgstr "☕ Offrimi un caffè su <link>buymeacoffee.com</link>."
+
+msgid "Help and support"
+msgstr "Aiuto e supporto"
+
+msgid "Version %s"
+msgstr "Versione %s"
+
+msgid "Crafted with ❤️ by Damian Strohmaier @ <link>SparkElevate</link>."
+msgstr "Realizzato con ❤️ da Damian Strohmaier @ <link>SparkElevate</link>."
+
+msgid "Something went wrong. Please try again."
+msgstr "Qualcosa è andato storto. Riprova."
+
+msgid "The notice from “%s” will be shown again."
+msgstr "L’avviso di «%s» verrà mostrato di nuovo."
+
+msgid "“%s” updated."
+msgstr "«%s» aggiornato."
+
+msgid "Settings saved."
+msgstr "Impostazioni salvate."
+
+msgid "All"
+msgstr "Tutti"
+
+msgid "Temporary"
+msgstr "Temporaneo"
+
+msgid "All hidden notices. Currently new snoozes are hidden <strong>for all users</strong> by default — but you can adjust this individually for every notice."
+msgstr "Tutti gli avvisi nascosti. Al momento i nuovi vengono nascosti <strong>a tutti gli utenti</strong> per impostazione predefinita, ma puoi regolarlo avviso per avviso."
+
+msgid "All hidden notices. Currently new snoozes are hidden <strong>only for you</strong> by default — but you can adjust this individually for every notice."
+msgstr "Tutti gli avvisi nascosti. Al momento i nuovi vengono nascosti <strong>solo per te</strong> per impostazione predefinita, ma puoi regolarlo avviso per avviso."
+
+msgid "Show all again"
+msgstr "Mostra tutti di nuovo"
+
+msgid "No entry in this filter."
+msgstr "Nessun elemento in questo filtro."
+
+msgid "No notices hidden."
+msgstr "Nessun avviso nascosto."
+
+msgid "Choose the “All” filter to show every hidden notice."
+msgstr "Scegli il filtro «Tutti» per vedere tutti gli avvisi nascosti."
+
+msgid "As soon as you hide a notice in the backend it appears here as a card — with remaining time and scope."
+msgstr "Appena nascondi un avviso nella bacheca, compare qui come scheda, con il tempo rimanente e chi è interessato."
+
+msgid "Show “%s” again?"
+msgstr "Mostrare di nuovo «%s»?"
+
+msgid "The snooze will be lifted. This notice will then reappear in the backend:"
+msgstr "L’avviso non sarà più nascosto e ricomparirà nella bacheca:"
+
+msgid "Show all notices again?"
+msgstr "Mostrare di nuovo tutti gli avvisi?"
+
+msgid "%d notice will be shown again."
+msgid_plural "%d notices will be shown again."
+msgstr[0] "Verrà mostrato di nuovo %d avviso."
+msgstr[1] "Verranno mostrati di nuovo %d avvisi."
+
+msgid "The list will be emptied. %d notice reappears the next time the backend loads — including notices hidden for other roles or users."
+msgid_plural "The list will be emptied. All %d notices reappear the next time the backend loads — including notices hidden for other roles or users."
+msgstr[0] "L’elenco verrà svuotato. %d avviso ricomparirà al prossimo caricamento della bacheca, compresi quelli nascosti per altri ruoli o utenti."
+msgstr[1] "L’elenco verrà svuotato. Tutti i %d avvisi ricompariranno al prossimo caricamento della bacheca, compresi quelli nascosti per altri ruoli o utenti."

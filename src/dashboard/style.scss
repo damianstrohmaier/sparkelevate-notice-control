@@ -1,0 +1,78 @@
+/**
+ * Styles for the dashboard app under Settings → Notice Control.
+ */
+@use '../shared/base.scss';
+
+/* Preflight is disabled in tailwind.config.js, so this emits only
+   Tailwind's custom property defaults — no global reset. They are not
+   optional: transform, ring and font-variant-numeric utilities build
+   their values from those variables and silently do nothing without
+   them. */
+@tailwind base;
+@tailwind utilities;
+
+/* Same placement the admin "wrap" class would give the page, without
+   inheriting its heading and paragraph rules. The bottom padding keeps
+   the last card clear of the fixed footer. */
+.sparkelevate-notice-control-wrap {
+	clear: both;
+	margin: 10px 20px 0 2px;
+	padding-bottom: 64px;
+}
+
+/* WordPress pins #wpfooter to the bottom of the entire admin frame, so a
+   long admin menu drags it far below the actual content. On this screen
+   the app renders its own footer instead. */
+body.sparkelevate-notice-control-screen {
+	#wpfooter {
+		display: none;
+	}
+
+	/* That padding only exists to reserve room for the hidden footer. */
+	#wpbody-content {
+		padding-bottom: 0;
+	}
+}
+
+/* Stays at the bottom edge of the window while scrolling. It starts
+   where the admin menu ends, which is a different width depending on
+   whether the menu is expanded, folded or off-canvas. The right padding
+   keeps the version clear of the floating help button. */
+.nc-app-footer {
+	position: fixed;
+	right: 0;
+	bottom: 0;
+	left: 160px;
+	z-index: 90;
+	padding: 12px 76px 12px 22px;
+	background: #f0f0f1;
+	transition: opacity 0.25s ease;
+}
+
+/* Toasts appear in the same corner. Rather than let the footer shimmer
+   through behind them, it fades out while a toast is on screen and back
+   in once it is gone. The stack is rendered by a different bundle than
+   the footer, so :has() on the shared DOM is what connects the two. */
+body:has(.nc-toast-stack.nc-active) .nc-app-footer {
+	opacity: 0;
+	pointer-events: none;
+}
+
+body.folded .nc-app-footer,
+body.auto-fold .nc-app-footer {
+	left: 36px;
+}
+
+@media screen and (min-width: 961px) {
+	body.auto-fold .nc-app-footer {
+		left: 160px;
+	}
+}
+
+@media screen and (max-width: 782px) {
+	.nc-app-footer {
+		left: 0;
+		padding-right: 76px;
+		padding-left: 12px;
+	}
+}
